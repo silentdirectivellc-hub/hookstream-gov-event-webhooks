@@ -1,0 +1,362 @@
+{
+  "schema_version": "2026-12-26",
+  "snapshot_date": "2026-12-26",
+  "demo_signing_secret": "whsec_hookstream_public_demo_2026",
+  "events": [
+    {
+      "event_id": "evt_sec8k_36436726f44b2575",
+      "topic": "sec.edgar.form_8k",
+      "source": "SEC EDGAR EFTS",
+      "source_code": "sec_edgar_8k",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "Bicara Therapeutics Inc.",
+      "ticker": "BCAX",
+      "headline": "BCAX — Bicara Therapeutics Inc.: 1.01 Entry into a Material Definitive Agreement",
+      "summary": "SEC Form 8-K filed 2026-12-23 (Accession 0002023658-26-000008). Reported items: 1.01 Entry into a Material Definitive Agreement.",
+      "jurisdiction": "Boston, MA",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/2023658/000202365826000008/bcax-20261218.htm",
+      "attributes": {
+        "form_type": "8-K",
+        "accession_number": "0002023658-26-000008",
+        "cik": "0002023658",
+        "items": [
+          "1.01"
+        ],
+        "item_descriptions": [
+          "1.01 Entry into a Material Definitive Agreement"
+        ],
+        "period_ending": "2026-12-18",
+        "sic": "2834"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_sec8k_36436726f44b2575",
+        "X-HookStream-Topic": "sec.edgar.form_8k",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=74bb7c9f3d53dfe36e7c39d21fd877d8ad18d14031778497921d890834a2c698",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_sec8k_bbd3a8ee16035080",
+      "topic": "sec.edgar.form_8k",
+      "source": "SEC EDGAR EFTS",
+      "source_code": "sec_edgar_8k",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "Sinclair, Inc.",
+      "ticker": "SBGI",
+      "headline": "SBGI — Sinclair, Inc.: 2.01 Completion of Acquisition or Disposition of Assets",
+      "summary": "SEC Form 8-K filed 2026-12-23 (Accession 0001971213-26-000056). Reported items: 2.01 Completion of Acquisition or Disposition of Assets, 9.01 Financial Statements and Exhibits.",
+      "jurisdiction": "Hunt Valley, MD",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1971213/000197121326000056/sbgi-20261217.htm",
+      "attributes": {
+        "form_type": "8-K",
+        "accession_number": "0001971213-26-000056",
+        "cik": "0001971213",
+        "items": [
+          "2.01",
+          "9.01"
+        ],
+        "item_descriptions": [
+          "2.01 Completion of Acquisition or Disposition of Assets",
+          "9.01 Financial Statements and Exhibits"
+        ],
+        "period_ending": "2026-12-17",
+        "sic": "4833"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_sec8k_bbd3a8ee16035080",
+        "X-HookStream-Topic": "sec.edgar.form_8k",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=7a7474f31495fa4f3ea71b80b24421e9672dbe5cebf0f5e5d2b33f46fd49758f",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_sec8k_d12b3181ce13cd9c",
+      "topic": "sec.edgar.form_8k",
+      "source": "SEC EDGAR EFTS",
+      "source_code": "sec_edgar_8k",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "Angel Studios, Inc.",
+      "ticker": "ANGX",
+      "headline": "ANGX — Angel Studios, Inc.: 5.02 Departure/Election of Directors or Principal Officers",
+      "summary": "SEC Form 8-K filed 2026-12-23 (Accession 0001865200-26-000129). Reported items: 5.02 Departure/Election of Directors or Principal Officers.",
+      "jurisdiction": "Provo, UT",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1865200/000186520026000129/angx-20261217x8k.htm",
+      "attributes": {
+        "form_type": "8-K",
+        "accession_number": "0001865200-26-000129",
+        "cik": "0001865200",
+        "items": [
+          "5.02"
+        ],
+        "item_descriptions": [
+          "5.02 Departure/Election of Directors or Principal Officers"
+        ],
+        "period_ending": "2026-12-17",
+        "sic": "7812"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_sec8k_d12b3181ce13cd9c",
+        "X-HookStream-Topic": "sec.edgar.form_8k",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=cff581ec03a2e3d3b661d61a1ec0d38522d773cbd7b35144ca40a8deb4ed0e15",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_secf4_e3faad2527938bcd",
+      "topic": "sec.edgar.form_4_insider",
+      "source": "SEC EDGAR Form 4",
+      "source_code": "sec_edgar_form4",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "GOLAR LNG LTD",
+      "ticker": "GLNG",
+      "headline": "GLNG — Insider buy: Staubo Karl Fredrik (Chief Executive Officer) bought 15,000 sh ($675,000)",
+      "summary": "Staubo Karl Fredrik (Chief Executive Officer) filed SEC Form 4 for GOLAR LNG LTD (GLNG) on 2026-12-23: Open-market insider purchase of 15,000 shares at $45.00/sh ($675,000.00 total).",
+      "jurisdiction": "Hamilton, D0",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1207179/000211734226000004/wk-form4_1798060315.xml",
+      "attributes": {
+        "form_type": "4",
+        "accession_number": "0002117342-26-000004",
+        "reporting_owner": "Staubo Karl Fredrik",
+        "owner_role": "Chief Executive Officer",
+        "transaction_code": "P",
+        "transaction_label": "Open-market insider purchase",
+        "shares": 15000,
+        "price_usd": 45,
+        "total_value_usd": 675000,
+        "issuer_cik": "0001207179"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_secf4_e3faad2527938bcd",
+        "X-HookStream-Topic": "sec.edgar.form_4_insider",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=29b8a35d4005a94cdfc59d080ff5b2aa253cf1f1a20d51e47477cf8b38f68d91",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_secf4_c2eaeadb66ce0114",
+      "topic": "sec.edgar.form_4_insider",
+      "source": "SEC EDGAR Form 4",
+      "source_code": "sec_edgar_form4",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "GAIA, INC",
+      "ticker": "GAIA",
+      "headline": "GAIA — Insider buy: Carson, LLC (10% Owner) bought 285,810 sh ($354,587)",
+      "summary": "Carson, LLC (10% Owner) filed SEC Form 4 for GAIA, INC (GAIA) on 2026-12-23: Open-market insider purchase of 285,810 shares at $1.24/sh ($354,586.76 total).",
+      "jurisdiction": "Louisville, CO",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1089872/000216208226000010/form4.xml",
+      "attributes": {
+        "form_type": "4",
+        "accession_number": "0002162082-26-000010",
+        "reporting_owner": "Carson, LLC",
+        "owner_role": "10% Owner",
+        "transaction_code": "P",
+        "transaction_label": "Open-market insider purchase",
+        "shares": 285810,
+        "price_usd": 1.2406,
+        "total_value_usd": 354586.76,
+        "issuer_cik": "0001089872"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_secf4_c2eaeadb66ce0114",
+        "X-HookStream-Topic": "sec.edgar.form_4_insider",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=454f5160e8380621108cb0d05441c53b5abcbd3bd91088625cdd6442edcf4a2d",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_secf4_503e71354d39c7d1",
+      "topic": "sec.edgar.form_4_insider",
+      "source": "SEC EDGAR Form 4",
+      "source_code": "sec_edgar_form4",
+      "published_date": "2026-12-23",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "high",
+      "entity": "BrasilAgro - Brazilian Agricultural Real Estate Co",
+      "ticker": "LND",
+      "headline": "LND — Insider buy: Elsztain Alejandro Gustavo (Director) bought 13,381 sh ($37,796)",
+      "summary": "Elsztain Alejandro Gustavo (Director) filed SEC Form 4 for BrasilAgro - Brazilian Agricultural Real Estate Co (LND) on 2026-12-23: Open-market insider purchase of 13,381 shares at $2.82/sh ($37,795.97 total).",
+      "jurisdiction": "Sao Paulo",
+      "canonical_url": "https://www.sec.gov/Archives/edgar/data/1499849/000211976426000073/section16.xml",
+      "attributes": {
+        "form_type": "4",
+        "accession_number": "0002119764-26-000073",
+        "reporting_owner": "Elsztain Alejandro Gustavo",
+        "owner_role": "Director",
+        "transaction_code": "P",
+        "transaction_label": "Open-market insider purchase",
+        "shares": 13381,
+        "price_usd": 2.8246,
+        "total_value_usd": 37795.97,
+        "issuer_cik": "0001499849"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_secf4_503e71354d39c7d1",
+        "X-HookStream-Topic": "sec.edgar.form_4_insider",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=9d44965fa33ee06b570c51125e8789f25d1b9b99259bf85184a975e225dfecd5",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_fdafood_a0963370db75a513",
+      "topic": "fda.enforcement.food_recall",
+      "source": "openFDA Food Enforcement",
+      "source_code": "openfda_food",
+      "published_date": "2026-12-16",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "ticker": "",
+      "headline": "Class I Food Recall — FRESHPOINT CENTRAL FLORIDA, INC.: Item # 010851",
+      "summary": "Recall H-0273-2027 (Ongoing). Reason: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "jurisdiction": "Orlando, FL, United States",
+      "canonical_url": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0273-2027%22",
+      "attributes": {
+        "recall_number": "H-0273-2027",
+        "fda_event_id": "100424",
+        "classification": "Class I",
+        "status": "Ongoing",
+        "voluntary_mandated": "Voluntary: Firm initiated",
+        "recall_initiation_date": "2026-11-19",
+        "product_type": "Food",
+        "distribution_pattern": "Florida, Tennessee and Georgia",
+        "reason_for_recall": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+        "ndc": ""
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_fdafood_a0963370db75a513",
+        "X-HookStream-Topic": "fda.enforcement.food_recall",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=cc6c5301a747849ba3ee5ba8472c6868fe7508cf6a09421db11d0a96105aff82",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_fdafood_8a224d722a65242c",
+      "topic": "fda.enforcement.food_recall",
+      "source": "openFDA Food Enforcement",
+      "source_code": "openfda_food",
+      "published_date": "2026-12-16",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "ticker": "",
+      "headline": "Class I Food Recall — FRESHPOINT CENTRAL FLORIDA, INC.: Item # 010852",
+      "summary": "Recall H-0272-2027 (Ongoing). Reason: Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "jurisdiction": "Orlando, FL, United States",
+      "canonical_url": "https://api.fda.gov/food/enforcement.json?search=recall_number%3A%22H-0272-2027%22",
+      "attributes": {
+        "recall_number": "H-0272-2027",
+        "fda_event_id": "100424",
+        "classification": "Class I",
+        "status": "Ongoing",
+        "voluntary_mandated": "Voluntary: Firm initiated",
+        "recall_initiation_date": "2026-11-19",
+        "product_type": "Food",
+        "distribution_pattern": "Florida, Tennessee and Georgia",
+        "reason_for_recall": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+        "ndc": ""
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_fdafood_8a224d722a65242c",
+        "X-HookStream-Topic": "fda.enforcement.food_recall",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=03f6dcef4e1ade9c7d750c7b9d0f691e364c2e4473fdadb1f647a7e1b3e62a8d",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_fdadrug_8e5f90786afce72f",
+      "topic": "fda.enforcement.drug_recall",
+      "source": "openFDA Drug Enforcement",
+      "source_code": "openfda_drug",
+      "published_date": "2026-12-09",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "Game Changer Products, LLC",
+      "ticker": "",
+      "headline": "Class I Drug Recall — Game Changer Products, LLC: 10 Day Forecast",
+      "summary": "Recall D-0196-2027 (Ongoing). Reason: Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+      "jurisdiction": "Tampa, FL, United States",
+      "canonical_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0196-2027%22",
+      "attributes": {
+        "recall_number": "D-0196-2027",
+        "fda_event_id": "100323",
+        "classification": "Class I",
+        "status": "Ongoing",
+        "voluntary_mandated": "Voluntary: Firm initiated",
+        "recall_initiation_date": "2026-11-10",
+        "product_type": "Drugs",
+        "distribution_pattern": "Distributed nationwide in the USA including Guam, Northern Marianna island, and Puerto Rico",
+        "reason_for_recall": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
+        "ndc": ""
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_fdadrug_8e5f90786afce72f",
+        "X-HookStream-Topic": "fda.enforcement.drug_recall",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=7cce555b759b1984b5c8d7afa6626f49fd1803f5924da9be495c77455000d592",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    },
+    {
+      "event_id": "evt_fdadrug_ae8b89323a2bd605",
+      "topic": "fda.enforcement.drug_recall",
+      "source": "openFDA Drug Enforcement",
+      "source_code": "openfda_drug",
+      "published_date": "2026-11-25",
+      "harvested_at": "2026-12-26T20:29:07Z",
+      "severity": "critical",
+      "entity": "Eugia US LLC",
+      "ticker": "55150-471",
+      "headline": "Class I Drug Recall — Eugia US LLC: Vancomycin Hydrochloride for Injection USP",
+      "summary": "Recall D-0200-2027 (Ongoing). Reason: Presence of Particulate Matter: identified as glass",
+      "jurisdiction": "East Windsor, NJ, United States",
+      "canonical_url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0200-2027%22",
+      "attributes": {
+        "recall_number": "D-0200-2027",
+        "fda_event_id": "100263",
+        "classification": "Class I",
+        "status": "Ongoing",
+        "voluntary_mandated": "Voluntary: Firm initiated",
+        "recall_initiation_date": "2026-11-02",
+        "product_type": "Drugs",
+        "distribution_pattern": "USA Nationwide",
+        "reason_for_recall": "Presence of Particulate Matter: identified as glass",
+        "ndc": "55150-471"
+      },
+      "webhook_headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "X-HookStream-Event-Id": "evt_fdadrug_ae8b89323a2bd605",
+        "X-HookStream-Topic": "fda.enforcement.drug_recall",
+        "X-HookStream-Timestamp": "1798316962",
+        "X-HookStream-Signature": "t=1798316962,v1=5a5b14c2fbf39d8b251a4549c199b032047093ee0e449aceb18606361dcb2169",
+        "X-HookStream-Schema": "2026-12-26"
+      }
+    }
+  ]
+}
